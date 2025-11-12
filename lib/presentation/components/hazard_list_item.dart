@@ -96,8 +96,7 @@ class _HazardListItemState extends State<HazardListItem> {
                           ],
                         ),
                       ),
-
-                      /// Right side: status + color dot
+                      SizedBox(width: 16),
                       Row(
                         mainAxisSize: MainAxisSize.min,
                         children: [

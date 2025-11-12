@@ -74,5 +74,4 @@ class _FullScreenGalleryState extends State<FullScreenGallery> {
       ),
     );
   }
-
 }

@@ -44,5 +44,5 @@ app.*.map.json
 /android/app/profile
 /android/app/release
 
-.env.production
-.env.development
+#.env.production
+#.env.development

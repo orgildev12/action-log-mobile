@@ -69,7 +69,7 @@ class HazardModel {
     typeNameMn: json['type_name_mn'],
     locationNameEn: json['location_name_en'],
     locationNameMn: json['location_name_mn'],
-    isResponseConfirmed: json['is_response_confirmed'],
+    isResponseConfirmed: json['is_response_confirmed_2nd_stage'],
     responseBody: json['response_body'],
     isPrivate: json['is_private'],
     dateUpdated: json['date_updated'] != null
@@ -99,7 +99,7 @@ class HazardModel {
       'type_name_mn': typeNameMn,
       'location_name_en': locationNameEn,
       'location_name_mn': locationNameMn,
-      'is_response_confirmed': isResponseConfirmed,
+      'is_response_confirmed_2nd_stage': isResponseConfirmed,
       'response_body': responseBody,
       'is_private': isPrivate,
       'date_updated': dateUpdated?.toIso8601String(),
